@@ -1,0 +1,91 @@
+{
+  "sample_calls": [
+    {
+      "id": "call_001",
+      "title": "Accident Claim - Frustrated Customer",
+      "scenario": "customer_complaint",
+      "transcript": "Customer: Hi, I'm calling about my accident claim that I filed two weeks ago. I haven't heard anything back and I'm getting really frustrated. I was rear-ended at the intersection of Main Street and Oak Avenue last Tuesday around 3 PM. The other driver was clearly at fault and admitted it. My 2020 Honda Civic has significant damage to the rear bumper and trunk area. I have the police report number 789 and photos of the damage. This is unacceptable service! Agent: I'm sorry to hear about your frustration. Let me look into your claim immediately. Can you provide your policy number? Customer: It's ABC123456. I need this resolved quickly because I need my car for work. Agent: I understand your concern. Let me access your claim file right now and get you an update.",
+      "expected_sentiment": "negative",
+      "expected_escalation_risk": "high",
+      "expected_call_type": "claim_inquiry",
+      "key_points": [
+        "Accident claim filed 2 weeks ago",
+        "No response from insurance company",
+        "Rear-end collision at Main St and Oak Ave",
+        "2020 Honda Civic with rear damage",
+        "Police report #789 available",
+        "Customer needs car for work"
+      ]
+    },
+    {
+      "id": "call_002", 
+      "title": "New Policy Inquiry - Satisfied Customer",
+      "scenario": "new_policy",
+      "transcript": "Customer: Hello, I'm interested in getting a quote for auto insurance. I just bought a new 2023 Toyota Camry and need coverage. I've heard great things about your company from friends. Agent: Congratulations on your new car! I'd be happy to help you get a quote. Can you tell me a bit about your driving history and what coverage you're looking for? Customer: I've been driving for 15 years with no accidents or tickets. I'm looking for comprehensive coverage with a reasonable deductible. Agent: That's excellent! With your clean driving record, you'll qualify for our best rates. Let me gather some information to provide you with a customized quote.",
+      "expected_sentiment": "positive",
+      "expected_escalation_risk": "low",
+      "expected_call_type": "new_policy",
+      "key_points": [
+        "New customer seeking auto insurance quote",
+        "Recently purchased 2023 Toyota Camry",
+        "15 years driving experience, clean record",
+        "Interested in comprehensive coverage",
+        "Referred by friends"
+      ]
+    },
+    {
+      "id": "call_003",
+      "title": "Billing Complaint - Confused Customer", 
+      "scenario": "billing_issue",
+      "transcript": "Customer: I received my insurance bill and I'm confused about some charges. My premium went up by $50 this month and I don't understand why. I haven't had any claims or accidents. Agent: I understand your concern about the premium increase. Let me review your account to explain what happened. Can you provide your policy number? Customer: Sure, it's XYZ789012. I've been a customer for 5 years and this is the first time my rate has increased this much. Agent: Thank you. Let me check your account details and explain the reason for the premium adjustment. There may be factors affecting your rate that I can clarify for you.",
+      "expected_sentiment": "neutral",
+      "expected_escalation_risk": "medium", 
+      "expected_call_type": "complaint",
+      "key_points": [
+        "Premium increased by $50 this month",
+        "Customer has no recent claims or accidents",
+        "5-year customer, first significant rate increase",
+        "Policy number XYZ789012",
+        "Confused about reason for increase"
+      ]
+    }
+  ],
+  "test_scenarios": [
+    {
+      "name": "High Escalation Risk",
+      "description": "Test scenario for detecting high escalation risk customers",
+      "keywords": ["angry", "frustrated", "unacceptable", "manager", "complaint", "terrible service"],
+      "expected_actions": [
+        "Immediate escalation to supervisor",
+        "Empathetic response required", 
+        "Document interaction thoroughly",
+        "Follow up within 24 hours"
+      ]
+    },
+    {
+      "name": "New Customer Acquisition",
+      "description": "Test scenario for new customer onboarding",
+      "keywords": ["new customer", "quote", "coverage", "premium", "policy"],
+      "expected_actions": [
+        "Collect customer information",
+        "Assess risk factors",
+        "Calculate premium",
+        "Explain coverage options",
+        "Schedule follow-up"
+      ]
+    }
+  ],
+  "performance_metrics": {
+    "average_handle_time": "4:32",
+    "customer_satisfaction": "4.2/5",
+    "first_call_resolution": "78%",
+    "escalation_rate": "12%",
+    "claims_processed_daily": "23"
+  }
+}
+
+
+
+
+
+
